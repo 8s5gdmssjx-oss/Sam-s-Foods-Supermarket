@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sam’s Foods Supermarket</title>
+  <meta name="description" content="Sam’s Foods Supermarket – Fresh groceries at affordable prices.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Sam’s Foods Supermarket</h1>
+    <p>Fresh groceries at affordable prices</p>
+    <a href="#prices" class="btn">View Prices</a>
+  </header>
+
+  <section class="section">
+    <h2>About Us</h2>
+    <p>
+      Sam’s Foods Supermarket proudly serves the community with fresh produce,
+      quality groceries, and fair prices. Clean store, friendly service, and
+      everyday essentials all in one place.
+    </p>
+  </section>
+
+  <section class="section gray" id="prices">
+    <h2>Popular Grocery Items & Prices</h2>
+
+    <table class="price-table">
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Milk (1 Gallon)</td>
+        <td>$4.29</td>
+      </tr>
+      <tr>
+        <td>Eggs (12 Count)</td>
+        <td>$3.99</td>
+      </tr>
+      <tr>
+        <td>Bread (Loaf)</td>
+        <td>$2.49</td>
+      </tr>
+      <tr>
+        <td>Bananas (1 lb)</td>
+        <td>$0.69</td>
+      </tr>
+      <tr>
+        <td>Chicken Breast (1 lb)</td>
+        <td>$4.99</td>
+      </tr>
+      <tr>
+        <td>Rice (5 lb bag)</td>
+        <td>$6.99</td>
+      </tr>
+    </table>
+
+    <p class="note">Prices subject to change. Visit our store for full selection.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:samsfoods.atwater@gmail.com">samsfoods.atwater@gmail.com</a></p>
+    <p>Visit us in-store for the best deals.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Sam’s Foods Supermarket. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
